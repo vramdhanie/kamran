@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0e1712;
+  --color-moss: #16261c;
+  --color-moss-light: #1e3528;
+  --color-parch: #f2e8d0;
+  --color-parch-deep: #e7d9b8;
+  --color-gold: #c9a227;
+  --color-gold-light: #e8c968;
+  --color-crimson: #b5443c;
+  --color-faded: #cdbf9f;
+  --color-dim: #8d8268;
+  --font-display: var(--font-cinzel), serif;
+  --font-body: var(--font-crimson), serif;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-parch);
+  font-family: var(--font-body);
+}
+
+/* Parchment card that holds a story */
+.parchment {
+  background: linear-gradient(180deg, var(--color-parch) 0%, var(--color-parch-deep) 100%);
+  color: #2a2014;
+  border-top: 6px solid var(--color-gold);
+  box-shadow:
+    0 20px 50px #000c,
+    inset 0 0 0 1px #0002,
+    inset 0 0 60px #c9a22722;
+}
+
+/* Story prose: big readable serif, drop cap on the first paragraph */
+.tale p {
+  font-size: 1.1875rem;
+  line-height: 1.7;
+  margin-bottom: 0.875rem;
+}
+.tale > p:first-of-type::first-letter {
+  font-family: var(--font-display);
+  font-size: 3.375rem;
+  float: left;
+  line-height: 0.9;
+  padding: 4px 10px 0 0;
+  color: var(--color-crimson);
+}
