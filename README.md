@@ -1,5 +1,12 @@
 # Kamran — The Quest Log
 
+[![Deploy](https://github.com/vramdhanie/kamran/actions/workflows/deploy.yml/badge.svg)](https://github.com/vramdhanie/kamran/actions/workflows/deploy.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-c9a227.svg)](LICENSE)
+[![Next.js](https://img.shields.io/badge/Next.js-static_export-black?logo=nextdotjs)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38BDF8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-222?logo=github)](https://pages.github.com/)
+
 Short stories by Kamran, published at [kamranramdhanie.com](https://kamranramdhanie.com). Every story is a quest.
 
 ## Adding a story
@@ -30,3 +37,7 @@ pnpm build      # static export to out/
 ```
 
 Next.js (static export) + TypeScript + Tailwind CSS, deployed to GitHub Pages.
+
+## License
+
+The site code is [MIT licensed](LICENSE). The stories themselves (everything in `content/stories/`) are © Kamran Ramdhanie, all rights reserved — they are his, not part of the license.
